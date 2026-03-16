@@ -1,0 +1,25 @@
+.grid{
+    display: grid;
+    gap: 10px;
+    grid-template-columns: repeat(auto-fit ,minmax(250px,1fr));
+}
+
+.grid .card{
+    width: 100%;
+    height: auto;
+    background-color: aqua;
+    box-shadow: rgba(220, 20, 60, 0.542) 10px 0px 30px 10px;
+    transition: 0.5s ease-in;
+    overflow: hidden;
+}
+
+.grid .card:hover{
+    transform: translateY(30px) rotate(5deg);
+    border-radius: 20px;
+     box-shadow: rgba(6, 186, 3, 0.542) 10px 0px 30px 10px;
+}
+
+.grid .card img{
+    width: 100%;
+    height: 250px;
+}
